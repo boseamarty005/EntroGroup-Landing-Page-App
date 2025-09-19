@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EntroGroup — Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-dark">
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="logo">EntroGroup</div>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="menu">☰</button>
+    </div>
+  </header>
+  <main>
+<section class="section contact reveal-section">
+  <div class="container contact-grid">
+    <div class="contact-info reveal-item">
+      <h1>Contact Sales</h1>
+      <p>Ready to build? Reach out and our team will get back within one business day.</p>
+      <p><strong>Email:</strong> <a href="mailto:hello@entrogroup.com">hello@entrogroup.com</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+919876543210">+91 98765 43210</a></p>
+      <p style="color:var(--muted);font-size:0.95rem;">Office: Mon–Fri, 9:30 AM – 6:30 PM IST</p>
+    </div>
+    <form class="contact-form reveal-form" onsubmit="event.preventDefault(); alert('Thank you — we will contact you shortly!')">
+      <input type="text" placeholder="Name" required />
+      <input type="email" placeholder="Email" required />
+      <input type="text" placeholder="Company (optional)" />
+      <textarea placeholder="Tell us about your project" rows="6"></textarea>
+      <button class="btn" type="submit">Request Callback</button>
+    </form>
+  </div>
+</section>
+  </main>
+  <footer class="footer">
+    <div class="container">&copy; 2025 EntroGroup — Built with motion</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
